@@ -63,7 +63,7 @@ along with their descriptions and affected files, use git log to
 compare the BSP branch with its base. For example:
 
   # cd tmp/work-shared/<bsp_name>/kernel-source
-  # git log --no-merges --stat v6.12/standard/base..HEAD
+  # git log --no-merges --stat v6.18/standard/base..HEAD
 
 
 4. Boot Instructions
