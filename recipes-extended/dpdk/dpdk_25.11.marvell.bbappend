@@ -1,4 +1,5 @@
 COMPATIBLE_MACHINE:marvell-cn10xxx = "marvell-cn10xxx"
+DEFAULT_PREFERENCE:marvell-cn10xxx = "1"
 
 FILESEXTRAPATHS:prepend:marvell-cn10xxx := "${THISDIR}/${PN}:"
 
