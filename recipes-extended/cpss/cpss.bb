@@ -13,7 +13,7 @@ SRC_URI += " \
     file://0002-Makefile-Remove-Werror-flag.patch \
 "
 
-S = "${WORKDIR}/cpss-SDK11.23.07"
+S = "${UNPACKDIR}/cpss-SDK11.23.07"
 
 EXTRA_OEMAKE += " \
 	CC='${CC}' LD='${CC}' CROSS_COMPILE=${TARGET_PREFIX} \
