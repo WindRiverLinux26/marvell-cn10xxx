@@ -173,7 +173,7 @@ Due to the license issue, we can't provide either the CPSS source or binary
 package in Wind River Linux. If you really need this application, please follow
 the below steps to build the CPSS application:
 
-1) Copy sources-cpss-<SDK_RELEASE_VERSION>.tar.bz2 from the SDK11 to DL_DIR
+1) Copy sources-cpss-<SDK_RELEASE_VERSION>.tar.bz2 from the SDK13 to DL_DIR
     (Default: ${BUILDDIR}/downloads/)
 
 2) Add following lines to ${BUILDDIR}/conf/local.conf:
@@ -340,7 +340,7 @@ Take cpu core1 as an example, the commands and outputs are as follows:
     Decoding otx2 snapshot ...
     opening /root//otx2/cstrace.bin trace data file
     C-API packet print test
-    Library Version 1.2.0
+    Library Version 1.7.1
 
     c_api_pkt_print_test -ss_path /root/
 
@@ -367,8 +367,8 @@ The following steps can be used to validate the EDAC/GHES on cn10xxx:
     ~# echo 0x2ffff0000 > address && echo 0x20000101 > error_type && echo 1 > inject
 
 Below is an output example:
-    EDAC octeontx: Inject: CPU14: (0xc2000b10, 0xd, 0x2ffff0000, 0x1, 0x1) 0x0
-    EDAC MC0: 1 CE DMC1,R0,BG2 on any memory ( page:0x2ffff offset:0x0 grain:1 syndrome:0xa5a5a5a4 - rank:0 bank:3 row:32767 column:336 bit_position:0 single-bit ECC )
+    EDAC octeontx: Inject: CPU8: (0xc2000b10, 0xd, 0x2ffff0000, 0x1, 0x1) 0x0
+    EDAC MC0: 1 CE DMC1,R0,BG2 ( page:0x2ffff offset:0x0 syndrome:0x00000000a5a5a5a4 - rank:0 bank:3 row:49151 column:0 bit_position:0 status:0x00000103 addr: 0x00000002ffff0000 )
 
 10. DPDK
 ========
